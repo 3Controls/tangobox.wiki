@@ -1,0 +1,22 @@
+Basic project info
+==================
+
+Tango-Box is a Tango Controls demo virtual machine. 
+
+It will be in .ova format will be provide with the following software:
+
+* Operating system: Ubuntu 16.04, with lightweight window manager (Metacity)
+* Tango Controls 9.2.5, Tango Access control, PyTango,
+* Taurus, Vacca, Sardana,
+* Configured HDB/TDB, 
+* Configired SNAP,
+* Configured HDB++,
+* Configured PyAlarm with PANIC,
+* mTango, REST,
+* Device servers for popular/generic protocols: Serial, Modbus, PyPLC,
+* Examples – existing tango-box examples will be moved and upgraded if necessary,
+
+  * Additionally industry related simulation will be provided
+  * Development tools (PyCharm, Visual Studio Code) with example projects (to be defined)
+
+Docker containers will be used to simulate a distributed environment.  The tango-box manual will be updated.
