@@ -1,14 +1,31 @@
+Hardware respurces:
+* 2 x CPU
+* RAM - 2 GB
+* Graphics: 128MB / 3D acceleration enabled
+* Dysk: dynamic, 20GB, LVM
+
+OS: Ubuntu 16.04 LTS, 64bit
+ 
+Users:
+* tango-cs / pswd: tango
+* tanogsys / ?
+
 This wiki specifies what is going to be installed where (base paths):
 
 * Base packages
 
   * Tango 9.2.5 -> /usr/local
-  * PyTango -> /usr/local
-  * Taurus -> /usr/local
+  * PyTango 9.2.1 -> /usr/local
+  * Taurus 4.1 -> /usr/local
   * QTango -> /usr/local
 
 * Sources -> /home/tango-cs/src
 
-* Device servers -> /opt/tango-ds
+* Device servers -> /home/tango-cs/dservers/bin
 
-* Applications -> /opt/tango-apps ?
+* Applications -> binaries -> /home/tango-cs/bin/, ~/lib ~/share
+
+Window manager -> Metacity
+
+
+
