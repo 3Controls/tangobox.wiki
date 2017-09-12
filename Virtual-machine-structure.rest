@@ -5,6 +5,7 @@ Hardware respurces:
 * Dysk: dynamic, 20GB, LVM
 
 OS: Ubuntu 16.04 LTS, 64bit
+Python: 2.7
  
 Users:
 * tango-cs / pswd: tango
