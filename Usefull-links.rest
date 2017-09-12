@@ -1,0 +1,2 @@
+* Tango docs: http://tango-controls.readthedocs.io
+* Tango webpage: http://www.tango-controls.org
