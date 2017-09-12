@@ -1,0 +1,22 @@
+Respository structure:
+======================
+
+* docker - folder for docker images
+* vm - for vm scripts
+
+*Each valid command shell be documented in comments for tasks and put into script.*
+
+Branching
+=========
+
+**master** is always stable
+
+**develop** used for common development/test
+
+**prod** target branch for released VM
+
+Everyone is allowed to create own branches for his development.
+
+
+
+
