@@ -1,0 +1,14 @@
+This wiki specifies what is going to be installed where (base paths):
+
+* Base packages
+
+  * Tango 9.2.5 -> /usr/local
+  * PyTango -> /usr/local
+  * Taurus -> /usr/local
+  * QTango -> /usr/local
+
+* Sources -> /home/tango-cs/src
+
+* Device servers -> /opt/tango-ds
+
+* Applications -> /opt/tango-apps ?
