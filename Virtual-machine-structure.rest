@@ -17,7 +17,7 @@ This wiki specifies what is going to be installed where (base paths):
 * Base packages
 
   * Tango 9.2.5 -> /usr/local
-  * PyTango 9.2.1 -> /usr/local
+  * PyTango 9.2.5 -> /usr/local
   * Taurus 4.1 -> /usr/local
   * QTango -> /usr/local
 
