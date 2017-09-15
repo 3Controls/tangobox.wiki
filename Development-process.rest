@@ -19,5 +19,7 @@ Everyone is allowed to create own branches for his development.
 
 Changelog
 =========
-TangoBox_92_RC1
-TangoBox_92_RC2
+
+**TangoBox_92_RC1**
+
+**TangoBox_92_RC2**
