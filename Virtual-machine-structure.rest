@@ -1,4 +1,5 @@
 Hardware respurces:
+
 * 2 x CPU
 * RAM - 2 GB
 * Graphics: 128MB / 3D acceleration enabled
